@@ -26,6 +26,24 @@
       "situacao": "aprovado",
       "historia": "Hoje eles celebram o amor ao próximo. / silêncio / E amanhã?",
       "observacao": "Aprovado, mas o Windsor recusou por limite de envios; depende de envio manual pelo dono."
+    },
+    {
+      "data": "2026-12-25",
+      "hora": "12:00",
+      "video": "video-terra-marte.mp4",
+      "titulo": "Eles querem se mudar para Marte 👽🚀",
+      "descricao": "Os aliens foram avisar a Terra da mudança. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Terra, eles querem se mudar para Marte! / Você não vai sentir falta? / Eu ajudo com as malas."
+    },
+    {
+      "data": "2026-12-25",
+      "hora": "19:00",
+      "video": "video-dono.mp4",
+      "titulo": "Eles dividiram o planeta 👽🌍",
+      "descricao": "Dois aliens tentam entender as fronteiras aqui embaixo. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles."
     }
   ],
   "estoque": [
@@ -36,14 +54,6 @@
     {
       "video": "video-terra-responde.mp4",
       "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos."
-    },
-    {
-      "video": "video-terra-marte.mp4",
-      "historia": "Terra, eles querem se mudar para Marte! / Você não vai sentir falta? / Eu ajudo com as malas."
-    },
-    {
-      "video": "video-dono.mp4",
-      "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles."
     },
     {
       "video": "video-tempo.mp4",
