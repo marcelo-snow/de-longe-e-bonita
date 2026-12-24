@@ -110,6 +110,7 @@ FL=.5;TIP=[((300,560),1,400),((745,590),-1,640),((498,930),0,500)]
 def mk(txt,who):
     L=txt.split('|');sz=92 if len(L)==3 else 100 if len(L)==2 else 122
     ft=ImageFont.truetype('h.ttf',sz);w=max(ft.getlength(l) for l in L)
+    assert len(L)<=3 and w<=800,f'texto não cabe no balão ({len(L)} linhas, {w:.0f} px; máximo 3 linhas e 800 px): {txt}'
     rx=min(472,w/2+88);ry=len(L)*sz*.55+58;tip,side,cx=TIP[who]
     cx=min(max(cx,rx+20),980-rx);return (cx,262,rx,ry,tip,L,sz,side)
 WHO=[0,1 if Z['t'][1] else None,2 if EARTH else 1]

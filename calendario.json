@@ -1,0 +1,17 @@
+{
+  "horarios": ["12:00", "19:00"],
+  "fuso": "America/Sao_Paulo",
+  "publicados_ou_agendados": [],
+  "propostas": [
+    {"data": "2026-12-24", "hora": "12:00", "video": "video-como-ela-e-bonita.mp4", "titulo": "Como ela é bonita... 👽🌍", "descricao": "Dois aliens, um planeta e uma pergunta sem resposta. #shorts #tirinha #humor", "situacao": "aguardando"},
+    {"data": "2026-12-24", "hora": "19:00", "video": "video-natal.mp4", "titulo": "Hoje é amor ao próximo. E amanhã? 👽🎄", "descricao": "Os aliens descobriram o Natal. E ficaram com uma dúvida. #shorts #natal #tirinha", "situacao": "aguardando"}
+  ],
+  "estoque": [
+    {"video": "video-vida-inteligente.mp4", "historia": "Eles gastam bilhões procurando vida inteligente. / silêncio / Eu também procuraria em outro lugar."},
+    {"video": "video-terra-responde.mp4", "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos."},
+    {"video": "video-terra-marte.mp4", "historia": "Terra, eles querem se mudar para Marte! / Você não vai sentir falta? / Eu ajudo com as malas."},
+    {"video": "video-dono.mp4", "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles."},
+    {"video": "video-tempo.mp4", "reservado_para": "2026-12-31", "historia": "Eles vivem só uns 80 anos. / silêncio / Então por que vivem esperando a sexta-feira?"},
+    {"video": "video-terra-dia-da-terra.mp4", "reservado_para": "2027-04-22", "historia": "Terra, eles fizeram um dia só para você! / Não ficou emocionada? / E os outros 364?"}
+  ]
+}
