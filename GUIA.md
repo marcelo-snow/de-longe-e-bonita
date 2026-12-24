@@ -49,5 +49,9 @@ Requisitos: `pip install --break-system-packages numpy pillow opencv-python-head
 `propostas` guarda o que foi mostrado e a situação: `aguardando`, `aprovado`, `recusado`.
 
 ## Textos do YouTube
-Título curto que não entrega a piada, com 👽 e no máximo mais um emoji. Descrição de uma ou duas frases e
+**Regra do título (definida pelo dono do canal):** curto e sem entregar a piada. O título nunca revela, repete nem insinua
+a fala do último quadrinho. Use o começo da história ou o tema. Certo: "Hoje é amor ao próximo 👽🎄".
+Errado: "Hoje é amor ao próximo. E amanhã?". Com 👽 e no máximo mais um emoji.
+
+A descrição também não entrega o final. Uma ou duas frases e
 `#shorts #tirinha #humor` (até 4 hashtags). Não é conteúdo para crianças.
