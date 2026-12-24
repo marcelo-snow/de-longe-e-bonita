@@ -1,0 +1,5 @@
+codigo/*.mp4
+codigo/a_*.wav
+codigo/t_*.png
+codigo/c.png
+__pycache__/
