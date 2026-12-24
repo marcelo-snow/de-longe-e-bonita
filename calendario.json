@@ -4,23 +4,28 @@
     "19:00"
   ],
   "fuso": "America/Sao_Paulo",
-  "publicados_ou_agendados": [],
-  "propostas": [
+  "publicados_ou_agendados": [
     {
       "data": "2026-12-24",
       "hora": "12:00",
       "video": "video-como-ela-e-bonita.mp4",
       "titulo": "Como ela é bonita... 👽🌍",
       "descricao": "Dois aliens, um planeta e uma pergunta sem resposta. #shorts #tirinha #humor",
-      "situacao": "aprovado"
-    },
+      "situacao": "agendado",
+      "youtube_id": "Fni1ROFsbzI",
+      "historia": "Como ela é bonita... / silêncio / Por que eles não dão valor?"
+    }
+  ],
+  "propostas": [
     {
       "data": "2026-12-24",
       "hora": "19:00",
       "video": "video-natal.mp4",
       "titulo": "Hoje é amor ao próximo 👽🎄",
       "descricao": "Os aliens descobriram o Natal. E ficaram com uma dúvida. #shorts #natal #tirinha",
-      "situacao": "aprovado"
+      "situacao": "aprovado",
+      "historia": "Hoje eles celebram o amor ao próximo. / silêncio / E amanhã?",
+      "observacao": "Aprovado, mas o Windsor recusou por limite de envios; depende de envio manual pelo dono."
     }
   ],
   "estoque": [

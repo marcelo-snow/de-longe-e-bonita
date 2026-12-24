@@ -55,3 +55,8 @@ Errado: "Hoje é amor ao próximo. E amanhã?". Com 👽 e no máximo mais um em
 
 A descrição também não entrega o final. Uma ou duas frases e
 `#shorts #tirinha #humor` (até 4 hashtags). Não é conteúdo para crianças.
+
+## Limite de envios (visto em 24/12/2026)
+O plano de teste do Windsor aceita só 1 envio de vídeo ao YouTube por dia para a equipe toda; a conta zera às 5h de Brasília
+(meia-noite do Pacífico). Os planos pagos aceitam mais. Enquanto valer: envie o vídeo das 12h, peça ao dono para subir o das 19h
+pelo app do YouTube (mande o arquivo, título e descrição) e não insista depois da recusa.
