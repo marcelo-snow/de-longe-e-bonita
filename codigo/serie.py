@@ -92,7 +92,7 @@ ST={
 'natal':dict(a=[(E1,0,None,'talk',1),(E1,0,None,'smile',1),(A1,0,'sad','o',1.12)],b=[f2,(AR,0,'raise','flat',1),(A2,.46,None,'talkflat',1)],
  t=["Hoje eles celebram|o amor ao próximo.",None,"E amanhã?"]),
 'vida-inteligente':dict(a=[(E1,0,None,'talk',1),(E1,0,'up','o',1),(A1,0,'sad','flat',1.12)],b=[f2,(E2,0,None,'crook',1),(A2,.46,None,'talkflat',1)],
- t=["Eles gastam bilhões|procurando|vida inteligente.",None,"Eu também|procuraria|em outro lugar."]),
+ t=["Eles gastam milhões|procurando|vida inteligente.",None,"Eu também|procuraria|em outro lugar."]),
 'tempo':dict(a=[(E1,0,'sad','talkflat',1),((.3,1),.38,'sad','sad',1),(A1,0,'up','o',1.15)],b=[f2,(E2,0,'mad','flat',1),(A2,0,'mad','talkflat',1)],
  t=["Eles vivem só|uns 80 anos.",None,"Então por que|vivem esperando|a sexta-feira?"]),
 'dono':dict(a=[(E1,0,None,'talkflat',1),((.95,.95),0,'sad','flat',1.08),(A1,0,'up','o',1.18)],b=[f2,(E2,.5,None,'sad',1),(A2,.46,None,'talkflat',1)],

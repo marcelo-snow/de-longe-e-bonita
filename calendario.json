@@ -44,17 +44,27 @@
       "descricao": "Dois aliens tentam entender as fronteiras aqui embaixo. #shorts #tirinha #humor",
       "situacao": "aguardando",
       "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles."
+    },
+    {
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "video": "video-vida-inteligente.mp4",
+      "titulo": "Eles procuram vida inteligente 👽🔭",
+      "descricao": "Dois aliens acompanham a busca dos humanos pelo espaço. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Eles gastam milhões procurando vida inteligente. / silêncio / Eu também procuraria em outro lugar."
+    },
+    {
+      "data": "2026-12-26",
+      "hora": "19:00",
+      "video": "video-terra-responde.mp4",
+      "titulo": "Terra, precisamos conversar 👽🌍",
+      "descricao": "Os aliens estão preocupados com a Terra. Ela, nem tanto. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos."
     }
   ],
   "estoque": [
-    {
-      "video": "video-vida-inteligente.mp4",
-      "historia": "Eles gastam bilhões procurando vida inteligente. / silêncio / Eu também procuraria em outro lugar."
-    },
-    {
-      "video": "video-terra-responde.mp4",
-      "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos."
-    },
     {
       "video": "video-tempo.mp4",
       "reservado_para": "2026-12-31",
