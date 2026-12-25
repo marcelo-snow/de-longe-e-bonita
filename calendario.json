@@ -39,6 +39,16 @@
   ],
   "propostas": [
     {
+      "data": "2026-12-25",
+      "hora": "19:00",
+      "video": "video-dono.mp4",
+      "titulo": "Eles dividiram o planeta 👽🌍",
+      "descricao": "Dois aliens tentam entender as fronteiras aqui embaixo. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles.",
+      "observacao": "Aprovado, mas o Windsor recusou por limite de envios; depende de envio manual pelo dono."
+    },
+    {
       "data": "2026-12-26",
       "hora": "12:00",
       "video": "video-vida-inteligente.mp4",
@@ -60,10 +70,6 @@
     }
   ],
   "estoque": [
-    {
-      "video": "video-dono.mp4",
-      "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles."
-    },
     {
       "video": "video-tempo.mp4",
       "reservado_para": "2026-12-31",
