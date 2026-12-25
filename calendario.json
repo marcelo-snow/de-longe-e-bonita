@@ -14,45 +14,38 @@
       "situacao": "agendado",
       "youtube_id": "Fni1ROFsbzI",
       "historia": "Como ela é bonita... / silêncio / Por que eles não dão valor?"
-    }
-  ],
-  "propostas": [
+    },
     {
       "data": "2026-12-24",
       "hora": "19:00",
       "video": "video-natal.mp4",
       "titulo": "Hoje é amor ao próximo 👽🎄",
       "descricao": "Os aliens descobriram o Natal. E ficaram com uma dúvida. #shorts #natal #tirinha",
-      "situacao": "aprovado",
+      "situacao": "publicado",
       "historia": "Hoje eles celebram o amor ao próximo. / silêncio / E amanhã?",
-      "observacao": "Aprovado, mas o Windsor recusou por limite de envios; depende de envio manual pelo dono."
-    },
-    {
-      "data": "2026-12-25",
-      "hora": "12:00",
-      "video": "video-terra-marte.mp4",
-      "titulo": "Eles querem se mudar para Marte 👽🚀",
-      "descricao": "Os aliens foram avisar a Terra da mudança. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Terra, eles querem se mudar para Marte! / Você não vai sentir falta? / Eu ajudo com as malas."
+      "observacao": "Publicado manualmente pelo dono em 24/12, com outro título."
     },
     {
       "data": "2026-12-25",
       "hora": "19:00",
-      "video": "video-dono.mp4",
-      "titulo": "Eles dividiram o planeta 👽🌍",
-      "descricao": "Dois aliens tentam entender as fronteiras aqui embaixo. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles."
-    },
+      "video": "video-terra-marte.mp4",
+      "titulo": "Eles querem se mudar para Marte 👽🚀",
+      "descricao": "Os aliens foram avisar a Terra da mudança. #shorts #tirinha #humor",
+      "situacao": "agendado",
+      "historia": "Terra, eles querem se mudar para Marte! / Você não vai sentir falta? / Eu ajudo com as malas.",
+      "youtube_id": "VeQdeMar8qw"
+    }
+  ],
+  "propostas": [
     {
       "data": "2026-12-26",
       "hora": "12:00",
       "video": "video-vida-inteligente.mp4",
       "titulo": "Eles procuram vida inteligente 👽🔭",
       "descricao": "Dois aliens acompanham a busca dos humanos pelo espaço. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Eles gastam milhões procurando vida inteligente. / silêncio / Eu também procuraria em outro lugar."
+      "situacao": "aprovado",
+      "historia": "Eles gastam milhões procurando vida inteligente. / silêncio / Eu também procuraria em outro lugar.",
+      "observacao": "Aprovado pelo dono em 25/12; envio pelo Windsor em 26/12 às 5h20."
     },
     {
       "data": "2026-12-26",
@@ -60,11 +53,16 @@
       "video": "video-terra-responde.mp4",
       "titulo": "Terra, precisamos conversar 👽🌍",
       "descricao": "Os aliens estão preocupados com a Terra. Ela, nem tanto. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos."
+      "situacao": "aprovado",
+      "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos.",
+      "observacao": "O dono sobe pelo app do YouTube (limite de 1 envio por dia no Windsor)."
     }
   ],
   "estoque": [
+    {
+      "video": "video-dono.mp4",
+      "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles."
+    },
     {
       "video": "video-tempo.mp4",
       "reservado_para": "2026-12-31",
