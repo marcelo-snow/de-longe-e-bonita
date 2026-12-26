@@ -67,6 +67,24 @@
       "situacao": "aprovado",
       "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos.",
       "observacao": "O dono sobe pelo app do YouTube (limite de 1 envio por dia no Windsor)."
+    },
+    {
+      "data": "2026-12-27",
+      "hora": "12:00",
+      "video": "video-terra-janeiro.mp4",
+      "titulo": "Eles prometeram mudar em janeiro 👽📅",
+      "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?"
+    },
+    {
+      "data": "2026-12-27",
+      "hora": "19:00",
+      "video": "video-invasores.mp4",
+      "titulo": "Eles têm medo de invasores 👽🔒",
+      "descricao": "Dois aliens observam as portas trancadas aqui embaixo. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Eles trancam as portas com medo de invasores. / silêncio / Mas a gente nunca desceu."
     }
   ],
   "estoque": [

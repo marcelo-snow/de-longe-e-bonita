@@ -104,7 +104,11 @@ ST={
 'terra-marte':dict(m='smile',a=[(E1,0,'up','talkflat',1.08),(E1,0,'sad','sad',1.05),(D1,0,'up','o',1.15)],b=[f2,(E2,0,'sad','talkflat',1),(D2,0,'up','o',1)],
  t=["Terra, eles|querem se mudar|para Marte!","Você não vai|sentir falta?","Eu ajudo|com as malas."]),
 'terra-dia-da-terra':dict(m='flat',a=[(E1,0,None,'talk',1),(E1,0,'up','smile',1),(D1,0,'sad','flat',1.1)],b=[f2,(E2,0,'up','talk',1),(D2,.3,'sad','sad',1)],
- t=["Terra, eles|fizeram um dia|só para você!","Não ficou|emocionada?","E os outros 364?"])}
+ t=["Terra, eles|fizeram um dia|só para você!","Não ficou|emocionada?","E os outros 364?"]),
+'terra-janeiro':dict(m='flat',a=[(E1,0,'up','talk',1.08),(E1,0,'up','smile',1.05),(D1,0,'sad','flat',1.12)],b=[f2,(E2,0,'up','talkflat',1),(D2,.25,None,'crook',1)],
+ t=["Terra, eles|prometeram mudar|em janeiro!","Não é uma|boa notícia?","De que ano?"]),
+'invasores':dict(a=[(E1,0,None,'talkflat',1),(A1,0,'up','o',1.1),(E1,0,'sad','flat',1.12)],b=[f2,(AR,0,'raise','flat',1),(A2,.25,None,'talkflat',1)],
+ t=["Eles trancam|as portas com medo|de invasores.",None,"Mas a gente|nunca desceu."])}
 NAME=sys.argv[1];Z=ST[NAME];EARTH='m' in Z
 FL=.5;TIP=[((300,560),1,400),((745,590),-1,640),((498,930),0,500)]
 def mk(txt,who):
