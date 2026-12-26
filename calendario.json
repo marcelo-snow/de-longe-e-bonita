@@ -35,18 +35,16 @@
       "historia": "Terra, eles querem se mudar para Marte! / Você não vai sentir falta? / Eu ajudo com as malas.",
       "youtube_id": "VeQdeMar8qw",
       "observacao": "Publicado na hora, a pedido do dono."
-    }
-  ],
-  "propostas": [
+    },
     {
       "data": "2026-12-25",
       "hora": "19:00",
       "video": "video-dono.mp4",
       "titulo": "Eles dividiram o planeta 👽🌍",
       "descricao": "Dois aliens tentam entender as fronteiras aqui embaixo. #shorts #tirinha #humor",
-      "situacao": "aprovado",
+      "situacao": "publicado",
       "historia": "Eles dividiram o planeta e brigam pelos pedaços. / silêncio / E no fim, é a terra que fica com eles.",
-      "observacao": "Aprovado, mas o Windsor recusou por limite de envios; depende de envio manual pelo dono."
+      "observacao": "Subido pelo dono em 25/12 às 19:59; no canal aparece \"Divisões erradas... #humor #tirinha\" (associado pelo título e horário)."
     },
     {
       "data": "2026-12-26",
@@ -54,10 +52,12 @@
       "video": "video-vida-inteligente.mp4",
       "titulo": "Eles procuram vida inteligente 👽🔭",
       "descricao": "Dois aliens acompanham a busca dos humanos pelo espaço. #shorts #tirinha #humor",
-      "situacao": "aprovado",
+      "situacao": "agendado",
       "historia": "Eles gastam milhões procurando vida inteligente. / silêncio / Eu também procuraria em outro lugar.",
-      "observacao": "Aprovado pelo dono em 25/12; envio pelo Windsor em 26/12 às 5h20."
-    },
+      "youtube_id": "pj4SAB4UCkM"
+    }
+  ],
+  "propostas": [
     {
       "data": "2026-12-26",
       "hora": "19:00",
