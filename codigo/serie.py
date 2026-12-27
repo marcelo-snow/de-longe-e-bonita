@@ -112,7 +112,27 @@ ST={
 'bolso':dict(a=[(E1,0,'up','talk',1.05),(E1,0,None,'smile',1),(A1,0,'sad','flat',1.12)],b=[f2,(E2,0,'raise','crook',1),(A2,.46,None,'talkflat',1)],
  t=["Eles carregam|o mundo inteiro|no bolso.",None,"E não sabem|o nome do vizinho."]),
 'terra-descansar':dict(m='smile',a=[(E1,0,'sad','talkflat',1.05),(E1,0,'up','flat',1.05),(D1,0,'up','o',1.18)],b=[f2,(E2,0,'raise','talkflat',1),(D2,0,'up','flat',1.08)],
- t=["Terra, eles|trabalham a vida|toda para descansar!","E eles|conseguem?","Conseguem.|Em paz."])}
+ t=["Terra, eles|trabalham a vida|toda para descansar!","E eles|conseguem?","Conseguem.|Em paz."]),
+'papel':dict(a=[(E1,0,None,'talk',1),(E1,0,'up','o',1.05),(A1,0,'sad','flat',1.14)],b=[f2,(E2,.25,None,'crook',1),(A2,.46,None,'talkflat',1)],
+ t=["Eles inventaram|um papel e deram|valor a ele.",None,"Agora o papel|diz quanto|eles valem."]),
+'terra-existem':dict(m='flat',a=[(E1,0,'up','talk',1.05),(E1,0,'up','smile',1.05),(D1,0,'sad','flat',1.15)],b=[f2,(E2,0,'raise','talkflat',1),(D2,0,'up','o',1.08)],
+ t=["Terra, eles|querem saber|por que existem!","E o que você|responde?","Eu me pergunto|a mesma coisa."]),
+'silencio':dict(a=[(E1,0,None,'talkflat',1),((.3,1),0,'up','flat',1.05),(A1,0,'sad','sad',1.12)],b=[f2,((0,.9),.35,None,'flat',1),(A2,.25,'sad','talkflat',1)],
+ t=["Eles nunca ficam|em silêncio.",None,"Têm medo|de se ouvir."]),
+'terra-fim':dict(m='smile',a=[(E1,0,'sad','talkflat',1.08),(E1,0,'sad','flat',1.05),(D1,0,'up','o',1.18)],b=[f2,(E2,0,'raise','talkflat',1),(D2,0,'up','o',1.08)],
+ t=["Terra, eles|têm medo do fim|do mundo!","Vai demorar?","O meu, vai.|O deles, nem tanto."]),
+'livres':dict(a=[(E1,0,'up','talk',1.05),(E1,0,None,'smile',1),(A1,0,'up','o',1.15)],b=[f2,(AR,0,'raise','flat',1),(A2,.4,None,'talkflat',1)],
+ t=["Eles juram|que são livres.",None,"E o despertador|é de quem?"]),
+'terra-compras':dict(m='flat',a=[(E1,0,'up','talk',1.05),(E1,0,'up','smile',1.05),(D1,0,'sad','sad',1.12)],b=[f2,(E2,0,'raise','talkflat',1),(D2,.3,'sad','flat',1)],
+ t=["Terra, eles|compram para|ser felizes!","E funciona?","Até jogarem|a felicidade|em mim."]),
+'momentos':dict(a=[(E1,0,'up','talk',1.05),(E1,.2,None,'smile',1),(A1,0,'sad','flat',1.12)],b=[f2,(E2,0,'raise','crook',1),(A2,.46,None,'talkflat',1)],
+ t=["Eles filmam|cada momento.",None,"Para lembrar do|que não viveram."]),
+'terra-flores':dict(m='flat',a=[(E1,0,None,'talkflat',1.05),(E1,0,'sad','flat',1.05),(D1,0,'sad','o',1.18)],b=[f2,(E2,0,'raise','talkflat',1),(D2,.2,'sad','flat',1.05)],
+ t=["Terra, eles vivem|como se não|fossem morrer!","E ninguém avisa?","Eu aviso.|Eles mandam flores."]),
+'racional':dict(a=[(E1,0,None,'talk',1),(E1,0,'up','flat',1.05),(A1,0,'up','o',1.12)],b=[f2,(AR,.2,'raise','crook',1),(A2,.46,None,'talkflat',1)],
+ t=["Eles se chamam|de animal racional.",None,"O nome|foi ideia deles."]),
+'volta-no-sol':dict(a=[(E1,0,'up','talk',1.08),(E1,0,None,'smile',1.05),(A1,0,'sad','flat',1.14)],b=[f2,(E2,.35,None,'flat',1),(A2,.46,None,'talkflat',1)],
+ t=["Eles comemoram|mais uma volta|ao redor do Sol!",None,"E continuam|no mesmo lugar."])}
 NAME=sys.argv[1];Z=ST[NAME];EARTH='m' in Z
 FL=.5;TIP=[((300,560),1,400),((745,590),-1,640),((498,930),0,500)]
 def mk(txt,who):
