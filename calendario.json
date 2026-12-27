@@ -101,6 +101,116 @@
       "historia": "Eles carregam o mundo inteiro no bolso. / silêncio / E não sabem o nome do vizinho.",
       "servico": "windsor",
       "observacao": "Aprovado em 27/12; envio programado para 28/12 as 5h20, com publicacao as 12h."
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "19:00",
+      "video": "video-papel.mp4",
+      "titulo": "Eles inventaram um papel 👽💵",
+      "descricao": "Dois aliens tentam entender o que é ter valor. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Eles inventaram um papel e deram valor a ele. / silêncio / Agora o papel diz quanto eles valem.",
+      "servico": "buffer",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "12:00",
+      "video": "video-terra-existem.mp4",
+      "titulo": "Eles querem saber por que existem 👽❓",
+      "descricao": "Os aliens levaram a grande pergunta para a Terra. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Terra, eles querem saber por que existem! / E o que você responde? / Eu me pergunto a mesma coisa.",
+      "servico": "windsor",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "19:00",
+      "video": "video-silencio.mp4",
+      "titulo": "Eles nunca ficam em silêncio 👽🔇",
+      "descricao": "Dois aliens escutam o barulho aqui embaixo. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Eles nunca ficam em silêncio. / silêncio / Têm medo de se ouvir.",
+      "servico": "buffer",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2026-12-31",
+      "hora": "19:00",
+      "video": "video-terra-fim.mp4",
+      "titulo": "Eles têm medo do fim do mundo 👽🌍",
+      "descricao": "Os aliens foram perguntar à Terra quanto tempo falta. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Terra, eles têm medo do fim do mundo! / Vai demorar? / O meu, vai. O deles, nem tanto.",
+      "servico": "buffer",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "12:00",
+      "video": "video-volta-no-sol.mp4",
+      "titulo": "Mais uma volta no Sol 👽🎆",
+      "descricao": "Dois aliens assistem à festa de Ano Novo. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Eles comemoram mais uma volta ao redor do Sol! / silêncio / E continuam no mesmo lugar.",
+      "servico": "windsor",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "19:00",
+      "video": "video-terra-compras.mp4",
+      "titulo": "Eles compram para ser felizes 👽🛒",
+      "descricao": "Os aliens quiseram saber da Terra se dá certo. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Terra, eles compram para ser felizes! / E funciona? / Até jogarem a felicidade em mim.",
+      "servico": "buffer",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "video": "video-livres.mp4",
+      "titulo": "Eles juram que são livres 👽🕊️",
+      "descricao": "Dois aliens têm uma dúvida sobre a liberdade. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Eles juram que são livres. / silêncio / E o despertador é de quem?",
+      "servico": "windsor",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2027-01-02",
+      "hora": "19:00",
+      "video": "video-terra-flores.mp4",
+      "titulo": "Eles se acham eternos 👽⏳",
+      "descricao": "Os aliens foram conversar com a Terra sobre o tempo deles. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Terra, eles vivem como se não fossem morrer! / E ninguém avisa? / Eu aviso. Eles mandam flores.",
+      "servico": "buffer",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2027-01-03",
+      "hora": "12:00",
+      "video": "video-momentos.mp4",
+      "titulo": "Eles filmam cada momento 👽📹",
+      "descricao": "Dois aliens tentam entender tantas câmeras ligadas. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Eles filmam cada momento. / silêncio / Para lembrar do que não viveram.",
+      "servico": "windsor",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2027-01-03",
+      "hora": "19:00",
+      "video": "video-racional.mp4",
+      "titulo": "O tal do animal racional 👽🧠",
+      "descricao": "Dois aliens estudam a espécie mais curiosa do planeta. #shorts #tirinha #humor",
+      "situacao": "aprovado",
+      "historia": "Eles se chamam de animal racional. / silêncio / O nome foi ideia deles.",
+      "servico": "buffer",
+      "observacao": "Aprovado pelo dono no chat em 27/12/2026."
     }
   ],
   "estoque": [
@@ -120,67 +230,6 @@
       "video": "video-terra-dia-da-terra.mp4",
       "reservado_para": "2027-04-22",
       "historia": "Terra, eles fizeram um dia só para você! / Não ficou emocionada? / E os outros 364?"
-    },
-    {
-      "video": "video-papel.mp4",
-      "titulo": "Eles inventaram um papel 👽💵",
-      "descricao": "Dois aliens tentam entender o que é ter valor. #shorts #tirinha #humor",
-      "historia": "Eles inventaram um papel e deram valor a ele. / silêncio / Agora o papel diz quanto eles valem."
-    },
-    {
-      "video": "video-terra-existem.mp4",
-      "titulo": "Eles querem saber por que existem 👽❓",
-      "descricao": "Os aliens levaram a grande pergunta para a Terra. #shorts #tirinha #humor",
-      "historia": "Terra, eles querem saber por que existem! / E o que você responde? / Eu me pergunto a mesma coisa."
-    },
-    {
-      "video": "video-silencio.mp4",
-      "titulo": "Eles nunca ficam em silêncio 👽🔇",
-      "descricao": "Dois aliens escutam o barulho aqui embaixo. #shorts #tirinha #humor",
-      "historia": "Eles nunca ficam em silêncio. / silêncio / Têm medo de se ouvir."
-    },
-    {
-      "video": "video-terra-fim.mp4",
-      "titulo": "Eles têm medo do fim do mundo 👽🌍",
-      "descricao": "Os aliens foram perguntar à Terra quanto tempo falta. #shorts #tirinha #humor",
-      "historia": "Terra, eles têm medo do fim do mundo! / Vai demorar? / O meu, vai. O deles, nem tanto."
-    },
-    {
-      "video": "video-livres.mp4",
-      "titulo": "Eles juram que são livres 👽🕊️",
-      "descricao": "Dois aliens têm uma dúvida sobre a liberdade. #shorts #tirinha #humor",
-      "historia": "Eles juram que são livres. / silêncio / E o despertador é de quem?"
-    },
-    {
-      "video": "video-terra-compras.mp4",
-      "titulo": "Eles compram para ser felizes 👽🛒",
-      "descricao": "Os aliens quiseram saber da Terra se dá certo. #shorts #tirinha #humor",
-      "historia": "Terra, eles compram para ser felizes! / E funciona? / Até jogarem a felicidade em mim."
-    },
-    {
-      "video": "video-momentos.mp4",
-      "titulo": "Eles filmam cada momento 👽📹",
-      "descricao": "Dois aliens tentam entender tantas câmeras ligadas. #shorts #tirinha #humor",
-      "historia": "Eles filmam cada momento. / silêncio / Para lembrar do que não viveram."
-    },
-    {
-      "video": "video-terra-flores.mp4",
-      "titulo": "Eles se acham eternos 👽⏳",
-      "descricao": "Os aliens foram conversar com a Terra sobre o tempo deles. #shorts #tirinha #humor",
-      "historia": "Terra, eles vivem como se não fossem morrer! / E ninguém avisa? / Eu aviso. Eles mandam flores."
-    },
-    {
-      "video": "video-racional.mp4",
-      "titulo": "O tal do animal racional 👽🧠",
-      "descricao": "Dois aliens estudam a espécie mais curiosa do planeta. #shorts #tirinha #humor",
-      "historia": "Eles se chamam de animal racional. / silêncio / O nome foi ideia deles."
-    },
-    {
-      "video": "video-volta-no-sol.mp4",
-      "reservado_para": "2027-01-01",
-      "titulo": "Mais uma volta no Sol 👽🎆",
-      "descricao": "Dois aliens assistem à festa de Ano Novo. #shorts #tirinha #humor",
-      "historia": "Eles comemoram mais uma volta ao redor do Sol! / silêncio / E continuam no mesmo lugar."
     }
   ]
 }
