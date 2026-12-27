@@ -55,27 +55,17 @@
       "situacao": "publicado",
       "historia": "Eles gastam milhões procurando vida inteligente. / silêncio / Eu também procuraria em outro lugar.",
       "youtube_id": "pj4SAB4UCkM"
-    }
-  ],
-  "propostas": [
-    {
-      "data": "2026-12-26",
-      "hora": "19:00",
-      "video": "video-terra-responde.mp4",
-      "titulo": "Terra, precisamos conversar 👽🌍",
-      "descricao": "Os aliens estão preocupados com a Terra. Ela, nem tanto. #shorts #tirinha #humor",
-      "situacao": "aprovado",
-      "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos.",
-      "observacao": "O dono sobe pelo app do YouTube (limite de 1 envio por dia no Windsor)."
     },
     {
       "data": "2026-12-27",
-      "hora": "12:00",
-      "video": "video-terra-janeiro.mp4",
-      "titulo": "Eles prometeram mudar em janeiro 👽📅",
-      "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?"
+      "hora": "13:26",
+      "video": "video-terra-responde.mp4",
+      "titulo": "Terra, precisamos conversar 👽🌍",
+      "descricao": "Os aliens estão preocupados com a Terra. Ela, nem tanto. #shorts #tirinha #humor",
+      "situacao": "publicado",
+      "historia": "Terra, os humanos estão acabando com você! / E você não vai fazer nada? / Calma. Os dinossauros também se achavam os donos.",
+      "youtube_id": "9tCpz1PD6_M",
+      "observacao": "Era o das 19h de 26/12; publicado pelo Windsor em 27/12 a pedido do dono."
     },
     {
       "data": "2026-12-27",
@@ -83,29 +73,44 @@
       "video": "video-invasores.mp4",
       "titulo": "Eles têm medo de invasores 👽🔒",
       "descricao": "Dois aliens observam as portas trancadas aqui embaixo. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Eles trancam as portas com medo de invasores. / silêncio / Mas a gente nunca desceu."
+      "situacao": "agendado",
+      "historia": "Eles trancam as portas com medo de invasores. / silêncio / Mas a gente nunca desceu.",
+      "servico": "buffer",
+      "buffer_id": "6b313dd9ff2c8162da72d085"
     },
+    {
+      "data": "2026-12-28",
+      "hora": "19:02",
+      "video": "video-terra-descansar.mp4",
+      "titulo": "Eles trabalham a vida toda 👽💼",
+      "descricao": "Os aliens foram perguntar à Terra se vale a pena. #shorts #tirinha #humor",
+      "situacao": "agendado",
+      "historia": "Terra, eles trabalham a vida toda para descansar! / E eles conseguem? / Conseguem. Em paz.",
+      "servico": "buffer",
+      "buffer_id": "6b313e643e18cd5004c3589f"
+    }
+  ],
+  "propostas": [
     {
       "data": "2026-12-28",
       "hora": "12:00",
       "video": "video-bolso.mp4",
       "titulo": "Eles têm o mundo no bolso 👽📱",
       "descricao": "Dois aliens tentam entender o que os humanos tanto olham. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Eles carregam o mundo inteiro no bolso. / silêncio / E não sabem o nome do vizinho."
-    },
-    {
-      "data": "2026-12-28",
-      "hora": "19:00",
-      "video": "video-terra-descansar.mp4",
-      "titulo": "Eles trabalham a vida toda 👽💼",
-      "descricao": "Os aliens foram perguntar à Terra se vale a pena. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Terra, eles trabalham a vida toda para descansar! / E eles conseguem? / Conseguem. Em paz."
+      "situacao": "aprovado",
+      "historia": "Eles carregam o mundo inteiro no bolso. / silêncio / E não sabem o nome do vizinho.",
+      "servico": "windsor",
+      "observacao": "Aprovado em 27/12; envio programado para 28/12 as 5h20, com publicacao as 12h."
     }
   ],
   "estoque": [
+    {
+      "video": "video-terra-janeiro.mp4",
+      "reservado_para": "2026-12-29",
+      "titulo": "Eles prometeram mudar em janeiro 👽📅",
+      "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor",
+      "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?"
+    },
     {
       "video": "video-tempo.mp4",
       "reservado_para": "2026-12-31",

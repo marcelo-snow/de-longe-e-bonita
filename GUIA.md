@@ -56,7 +56,9 @@ Errado: "Hoje é amor ao próximo. E amanhã?". Com 👽 e no máximo mais um em
 A descrição também não entrega o final. Uma ou duas frases e
 `#shorts #tirinha #humor` (até 4 hashtags). Não é conteúdo para crianças.
 
-## Limite de envios (visto em 24/12/2026)
-O plano de teste do Windsor aceita só 1 envio de vídeo ao YouTube por dia para a equipe toda; a conta zera às 5h de Brasília
-(meia-noite do Pacífico). Os planos pagos aceitam mais. Enquanto valer: envie o vídeo das 12h, peça ao dono para subir o das 19h
-pelo app do YouTube (mande o arquivo, título e descrição) e não insista depois da recusa.
+## Publicação e aprovação (desde 27/12/2026)
+- **12h: Windsor**, conta 255876. Aceita 1 envio por dia; a conta zera às 5h de Brasília (meia-noite do Pacífico).
+- **19h: Buffer**, canal 6b313d8dff36e1dda2fe1e6b (organização 6b313cf2bd49fedec06cd1a2). O plano grátis aceita 1 Short a cada
+  24 horas corridas: marque pelo menos 2 minutos depois do horário em que saiu o último Short do Buffer.
+- O dono aprova cada vídeo cerca de 1 hora antes (avisos perto das 11h e das 18h). Sem aprovação dele no chat, nada sai.
+- Em `calendario.json`, `servico` diz por onde o vídeo sai (`windsor` ou `buffer`) e `buffer_id` guarda o id do post no Buffer.
