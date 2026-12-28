@@ -105,6 +105,16 @@
   "propostas": [
     {
       "data": "2026-12-29",
+      "hora": "12:00",
+      "video": "video-terra-janeiro.mp4",
+      "titulo": "Eles prometeram mudar em janeiro 👽📅",
+      "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?",
+      "servico": "windsor"
+    },
+    {
+      "data": "2026-12-29",
       "hora": "19:00",
       "video": "video-papel.mp4",
       "titulo": "Eles inventaram um papel 👽💵",
@@ -215,13 +225,6 @@
     }
   ],
   "estoque": [
-    {
-      "video": "video-terra-janeiro.mp4",
-      "reservado_para": "2026-12-29",
-      "titulo": "Eles prometeram mudar em janeiro 👽📅",
-      "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor",
-      "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?"
-    },
     {
       "video": "video-tempo.mp4",
       "reservado_para": "2026-12-31",
