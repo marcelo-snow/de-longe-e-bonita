@@ -73,10 +73,22 @@
       "video": "video-invasores.mp4",
       "titulo": "Eles têm medo de invasores 👽🔒",
       "descricao": "Dois aliens observam as portas trancadas aqui embaixo. #shorts #tirinha #humor",
-      "situacao": "agendado",
+      "situacao": "publicado",
       "historia": "Eles trancam as portas com medo de invasores. / silêncio / Mas a gente nunca desceu.",
       "servico": "buffer",
-      "buffer_id": "6b313dd9ff2c8162da72d085"
+      "buffer_id": "6b313dd9ff2c8162da72d085",
+      "youtube_id": "7o9hNNAZqx8"
+    },
+    {
+      "data": "2026-12-28",
+      "hora": "12:00",
+      "video": "video-bolso.mp4",
+      "titulo": "Eles têm o mundo no bolso 👽📱",
+      "descricao": "Dois aliens tentam entender o que os humanos tanto olham. #shorts #tirinha #humor",
+      "situacao": "agendado",
+      "historia": "Eles carregam o mundo inteiro no bolso. / silêncio / E não sabem o nome do vizinho.",
+      "servico": "windsor",
+      "youtube_id": "aIZ_8ayyqYY"
     },
     {
       "data": "2026-12-28",
@@ -91,17 +103,6 @@
     }
   ],
   "propostas": [
-    {
-      "data": "2026-12-28",
-      "hora": "12:00",
-      "video": "video-bolso.mp4",
-      "titulo": "Eles têm o mundo no bolso 👽📱",
-      "descricao": "Dois aliens tentam entender o que os humanos tanto olham. #shorts #tirinha #humor",
-      "situacao": "aprovado",
-      "historia": "Eles carregam o mundo inteiro no bolso. / silêncio / E não sabem o nome do vizinho.",
-      "servico": "windsor",
-      "observacao": "Aprovado em 27/12; envio programado para 28/12 as 5h20, com publicacao as 12h."
-    },
     {
       "data": "2026-12-29",
       "hora": "19:00",
