@@ -105,16 +105,6 @@
   "propostas": [
     {
       "data": "2026-12-29",
-      "hora": "12:00",
-      "video": "video-terra-janeiro.mp4",
-      "titulo": "Eles prometeram mudar em janeiro 👽📅",
-      "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?",
-      "servico": "windsor"
-    },
-    {
-      "data": "2026-12-29",
       "hora": "19:00",
       "video": "video-papel.mp4",
       "titulo": "Eles inventaram um papel 👽💵",
@@ -145,6 +135,16 @@
       "historia": "Eles nunca ficam em silêncio. / silêncio / Têm medo de se ouvir.",
       "servico": "buffer",
       "observacao": "Aprovado pelo dono no chat em 27/12/2026."
+    },
+    {
+      "data": "2026-12-31",
+      "hora": "12:00",
+      "video": "video-tempo.mp4",
+      "titulo": "Eles vivem só uns 80 anos 👽🕰️",
+      "descricao": "Dois aliens fazem as contas do tempo dos humanos. #shorts #tirinha #humor",
+      "situacao": "aguardando",
+      "historia": "Eles vivem só uns 80 anos. / silêncio / Então por que vivem esperando a sexta-feira?",
+      "servico": "windsor"
     },
     {
       "data": "2026-12-31",
@@ -226,14 +226,16 @@
   ],
   "estoque": [
     {
-      "video": "video-tempo.mp4",
-      "reservado_para": "2026-12-31",
-      "historia": "Eles vivem só uns 80 anos. / silêncio / Então por que vivem esperando a sexta-feira?"
-    },
-    {
       "video": "video-terra-dia-da-terra.mp4",
       "reservado_para": "2027-04-22",
       "historia": "Terra, eles fizeram um dia só para você! / Não ficou emocionada? / E os outros 364?"
+    },
+    {
+      "video": "video-terra-janeiro.mp4",
+      "reservado_para": null,
+      "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?",
+      "titulo": "Eles prometeram mudar em janeiro 👽📅",
+      "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor"
     }
   ]
 }
