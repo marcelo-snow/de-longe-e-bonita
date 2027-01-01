@@ -139,16 +139,6 @@
     },
     {
       "data": "2026-12-31",
-      "hora": "12:00",
-      "video": "video-tempo.mp4",
-      "titulo": "Eles vivem só uns 80 anos 👽🕰️",
-      "descricao": "Dois aliens fazem as contas do tempo dos humanos. #shorts #tirinha #humor",
-      "situacao": "aguardando",
-      "historia": "Eles vivem só uns 80 anos. / silêncio / Então por que vivem esperando a sexta-feira?",
-      "servico": "windsor"
-    },
-    {
-      "data": "2026-12-31",
       "hora": "19:00",
       "video": "video-terra-fim.mp4",
       "titulo": "Eles têm medo do fim do mundo 👽🌍",
@@ -237,6 +227,13 @@
       "historia": "Terra, eles prometeram mudar em janeiro! / Não é uma boa notícia? / De que ano?",
       "titulo": "Eles prometeram mudar em janeiro 👽📅",
       "descricao": "Os aliens levaram a boa notícia para a Terra. #shorts #tirinha #humor"
+    },
+    {
+      "video": "video-tempo.mp4",
+      "reservado_para": null,
+      "historia": "Eles vivem só uns 80 anos. / silêncio / Então por que vivem esperando a sexta-feira?",
+      "titulo": "Eles vivem só uns 80 anos 👽🕰️",
+      "descricao": "Dois aliens fazem as contas do tempo dos humanos. #shorts #tirinha #humor"
     }
   ]
 }
